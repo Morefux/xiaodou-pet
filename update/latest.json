@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4",
+  "versionCode": 7,
+  "versionName": "2.5",
   "publishedAt": "2026-12-18",
   "minSdk": 24,
-  "notes": "· 性能优化：图片采样解码 + LRU 缓存，内存占用大降；动画限 30fps 更省电\n· 语音修复：12 秒无输入自动停止、错误释放资源、可中途取消\n· 本地指令增强：返回/回桌面/最近任务/截屏、音量调节、亮度调节\n· 修复「打开设置」被误判成启动应用\n· 菜单分组：聊天/操作/外观/其他，支持滚动\n· 新增「修改系统设置」权限入口（调亮度用）",
-  "apkUrl": "https://aka.doubaocdn.com/s/cXuKXCz1NM",
+  "notes": "· 新增打电话：给某某打电话、按号码拨打，支持通讯录和中文数字号码\n· 新增发短信：给某某发短信说……\n· 新增闹钟/倒计时、手电筒、搜索/导航/打开网页\n· 新增滑动翻页、帮我输入文字、锁屏、电源菜单、通知栏、快捷设置\n· 新增电话/通讯录/短信/相机权限入口，没授权也会帮忙打开拨号盘或短信页\n· API 指令解析扩展：CALL/SMS/ALARM/TIMER/SEARCH/NAV\n· 菜单操作组新增：手电筒、锁屏、通知栏",
+  "apkUrl": "https://aka.doubaocdn.com/s/EJsqoLe3GR",
   "parts": []
 }
