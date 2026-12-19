@@ -1,0 +1,17 @@
+{
+  "id": "express",
+  "name": "查快递",
+  "icon": "📦",
+  "version": "1.0",
+  "category": "实用",
+  "desc": "查快递物流。配置快递接口后输入单号即可。",
+  "author": "小豆",
+  "triggers": ["快递", "物流", "包裹到哪了"],
+  "examples": ["查一下快递", "我的包裹到哪了"],
+  "search": {"base": "", "param": "no", "countParam": "", "count": 1, "fields": "", "maxChars": 900},
+  "steps": [
+    {"name": "查物流", "action": "search", "desc": "调用快递接口"},
+    {"name": "整理", "action": "ask", "desc": "API 整理物流轨迹", "prompt": "用户说：{{input}}。单号：{{query}}。物流接口返回：\n{{data}}\n请用中文简短告诉他包裹现在的状态。", "maxTokens": 150}
+  ],
+  "fallback": "快递技能还没配置接口"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "weather",
+  "name": "天气",
+  "icon": "🌤️",
+  "version": "1.0",
+  "category": "内容",
+  "desc": "查天气。可配置一个天气接口，拿回结果后由 API 用人话描述。",
+  "author": "小豆",
+  "triggers": ["天气", "下雨", "气温", "多少度", "冷不冷"],
+  "examples": ["明天天气怎么样", "今天会不会下雨"],
+  "search": {"base": "", "param": "city", "countParam": "", "count": 1, "fields": "", "maxChars": 900},
+  "steps": [
+    {"name": "查天气", "action": "search", "desc": "调用天气接口（需自行配置 base）"},
+    {"name": "描述", "action": "ask", "desc": "API 用人话描述", "prompt": "用户问：{{input}}。地点关键词：{{query}}。接口返回：\n{{data}}\n请用一句中文告诉他天气如何、要不要带伞。", "maxTokens": 120}
+  ],
+  "fallback": "天气技能还没配置接口地址"
+}

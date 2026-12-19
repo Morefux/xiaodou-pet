@@ -1,0 +1,17 @@
+{
+  "id": "music",
+  "name": "音乐推荐",
+  "icon": "🎵",
+  "version": "1.0",
+  "category": "内容",
+  "desc": "搜歌 / 找歌单。可调搜索接口，拿回歌名歌手后交给 API 组织成推荐清单。",
+  "author": "小豆",
+  "triggers": ["推荐音乐", "推荐歌曲", "好听的歌", "歌单", "来几首歌"],
+  "examples": ["推荐几首好听的歌", "来几首睡前听的歌"],
+  "search": {"base": "", "param": "q", "countParam": "num", "count": 6, "fields": "title,author,song,artist,album,url", "maxChars": 900},
+  "steps": [
+    {"name": "搜歌", "action": "search", "desc": "调用音乐接口（需自行配置 base）"},
+    {"name": "组织清单", "action": "ask", "desc": "API 按结果整理推荐", "prompt": "用户说：{{input}}。搜索关键词：{{query}}。搜到这些歌曲：\n{{data}}\n请整理成 5 首推荐，格式：歌名 - 歌手，附一句推荐理由，最多 200 字。", "maxTokens": 320}
+  ],
+  "fallback": "音乐技能还没配置搜索接口，装上后可在技能详情里改 base"
+}

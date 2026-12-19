@@ -1,0 +1,16 @@
+{
+  "id": "device",
+  "name": "设备助手",
+  "icon": "📱",
+  "version": "1.0",
+  "category": "实用",
+  "desc": "读电量、内存、存储、机型、网络、运营商、下次闹钟，可让 API 用人话总结。",
+  "author": "小豆",
+  "triggers": ["电量", "内存", "存储", "机型", "设备信息", "运营商"],
+  "examples": ["看看我手机", "还剩多少内存", "电量怎么样"],
+  "steps": [
+    {"name": "读本机信息", "action": "device_info", "desc": "读取电量/内存/存储/网络/机型"},
+    {"name": "用人话说", "action": "ask", "desc": "API 用一句人话总结", "prompt": "用户问：{{input}}。本机信息：\n{{data}}\n请用一句简短中文回答他。", "maxTokens": 90}
+  ],
+  "fallback": "{{data}}"
+}

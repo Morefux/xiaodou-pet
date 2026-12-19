@@ -1,0 +1,15 @@
+{
+  "id": "time",
+  "name": "时间日期",
+  "icon": "🕐",
+  "version": "1.0",
+  "category": "实用",
+  "desc": "问现在几点、今天几号、星期几。完全本地，不需要 API，也不需要联网。",
+  "author": "小豆",
+  "triggers": ["几点", "现在时间", "当前时间", "什么时间", "今天几号", "今天日期", "星期几", "周几", "今天星期"],
+  "examples": ["现在几点", "今天几号", "今天星期几"],
+  "steps": [
+    {"name": "读系统时间", "action": "current_time", "desc": "读取手机系统时间"},
+    {"name": "回答", "action": "reply", "desc": "本地话术返回", "prompt": "{{previous}}，{{nick}}"}
+  ]
+}

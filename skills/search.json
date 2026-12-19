@@ -1,0 +1,17 @@
+{
+  "id": "search",
+  "name": "联网搜索",
+  "icon": "🔍",
+  "version": "1.0",
+  "category": "内容",
+  "desc": "通用搜索：把关键词交给搜索接口拿回 N 条结果，再让 API 总结成一段中文回答。",
+  "author": "小豆",
+  "triggers": ["搜索", "百度一下", "搜一下", "上网查", "帮我查"],
+  "examples": ["搜索明天天气", "百度一下怎么做红烧肉", "查一下最近的科技新闻"],
+  "search": {"base": "", "param": "q", "countParam": "num", "count": 5, "fields": "", "maxChars": 900},
+  "steps": [
+    {"name": "搜索", "action": "search", "desc": "关键词调一次搜索接口"},
+    {"name": "总结", "action": "ask", "desc": "API 总结结果", "prompt": "用户问：{{input}}。关键词：{{query}}。搜索结果如下：\n{{data}}\n请用中文回答他的问题，简洁准确，最多 200 字；如果结果里没有答案就说「这些结果里没找到，要不换个问法」。", "maxTokens": 300}
+  ],
+  "fallback": "还没配置搜索接口。装上后在技能详情里改 base 就能用"
+}
