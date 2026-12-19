@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
-  "publishedAt": "2026-12-18",
+  "versionCode": 8,
+  "versionName": "2.6",
+  "publishedAt": "2026-12-19",
   "minSdk": 24,
-  "notes": "· 新增打电话：给某某打电话、按号码拨打，支持通讯录和中文数字号码\n· 新增发短信：给某某发短信说……\n· 新增闹钟/倒计时、手电筒、搜索/导航/打开网页\n· 新增滑动翻页、帮我输入文字、锁屏、电源菜单、通知栏、快捷设置\n· 新增电话/通讯录/短信/相机权限入口，没授权也会帮忙打开拨号盘或短信页\n· API 指令解析扩展：CALL/SMS/ALARM/TIMER/SEARCH/NAV\n· 菜单操作组新增：手电筒、锁屏、通知栏",
-  "apkUrl": "https://aka.doubaocdn.com/s/EJsqoLe3GR",
+  "notes": "· 新增静默拍照：说「拍照」或菜单点「📷 拍照」，不打开相机界面直接拍，存到相册 XiaodouPet 并冒泡「已拍照」\n· 新增截图：说「截屏」或菜单点「📸 截屏」，Android 11+ 静默截到相册 XiaodouPet，9/10 存系统 Screenshots\n· 前台服务补充 camera 类型，Android 7-9 增加存储权限（没给就存小豆专属目录）\n· 菜单「操作」组新增「📷 拍照」，截屏提示改成气泡显示保存位置",
+  "apkUrl": "https://aka.doubaocdn.com/s/WC7iWFOWYF",
   "parts": []
 }
