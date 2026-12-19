@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
+  "versionCode": 12,
+  "versionName": "3.0",
   "publishedAt": "2026-12-19",
   "minSdk": 24,
-  "notes": "· 语音识别换成内置离线 STT（Vosk 中文小模型）：不再调用系统语音识别、不弹系统界面、不用联网，APK 内置模型，首次使用自动解压\n· 修复切换形象/改设置后桌宠不显示要重启、长按菜单「帮我点一下」跳回 App 提示找不到、气泡弹出后不自动消失\n· 新增「技能商店」：9 个可下载技能（时间、闹钟、倒计时、设备、搜索、电影、音乐、天气、快递），用完显示技能名/关键词/参考条数/怎么做的\n· 包体变大到约 62MB 是因为内置了中文离线语音模型（解压约 68MB）",
-  "apkUrl": "https://aka.doubaocdn.com/s/31xMspAbBw",
+  "notes": "· 技能仓库改用国内镜像：自动依次尝试 gh-proxy.com → ghproxy.net → ghfast.top → ghproxy.cc → jsDelivr → gitmirror → GitHub 直连，刷新和下载都走通的节点；长按「刷新」可填自定义镜像\n· 修复点下载部分技能提示 HTTP 404：补齐了 7 个之前没传上 GitHub 的技能文件（时间、设备、搜索、电影、音乐、天气、快递）\n· 检查更新 / 更新内容同步也改走国内镜像，全失败才用本地日志\n· 新增「导入技能」：技能商店右上角点「导入」，支持选本地 .json 文件、粘贴 JSON 文本、填链接导入（GitHub 链接自动走镜像），导入后出现在「我的技能」并标记「本地导入」",
+  "apkUrl": "https://aka.doubaocdn.com/s/TqAaP9YNoi",
   "parts": []
 }
