@@ -1,1 +1,16 @@
-{"version":1,"updatedAt":"2026-12-19","base":"https://raw.githubusercontent.com/Morefux/xiaodou-pet/main/skills/","skills":[{"id":"time","name":"时间日期","icon":"🕐","version":"1.0","category":"实用","desc":"问现在几点、今天几号、星期几。完全本地，不需要 API，也不需要联网。","url":"time.json","size":783},{"id":"alarm","name":"闹钟助手","icon":"⏰","version":"1.0","category":"实用","desc":"一句话定闹钟，支持中文数字、上午/下午/晚上。","url":"alarm.json","size":1010},{"id":"timer","name":"倒计时","icon":"⏳","version":"1.0","category":"实用","desc":"一句话开始倒计时，支持分钟/秒钟/小时。","url":"timer.json","size":804},{"id":"device","name":"设备助手","icon":"📱","version":"1.0","category":"实用","desc":"读电量、内存、存储、机型、网络、运营商、下次闹钟。","url":"device.json","size":868},{"id":"search","name":"联网搜索","icon":"🔍","version":"1.0","category":"内容","desc":"通用搜索：关键词交给搜索接口拿回 N 条结果，再由 API 总结成中文回答。","url":"search.json","size":1197},{"id":"movie","name":"电影推荐","icon":"🎬","version":"1.0","category":"内容","desc":"搜电影 / 看最近上映。关键词交给搜索接口拿回结果，再让 API 点评推荐。","url":"movie.json","size":1385},{"id":"music","name":"音乐推荐","icon":"🎵","version":"1.0","category":"内容","desc":"搜歌 / 找歌单。可调搜索接口，拿回歌名歌手后交给 API 组织推荐清单。","url":"music.json","size":1175},{"id":"weather","name":"天气","icon":"🌤️","version":"1.0","category":"内容","desc":"查天气。可配置天气接口，拿回结果后由 API 用人话描述。","url":"weather.json","size":1010},{"id":"express","name":"查快递","icon":"📦","version":"1.0","category":"实用","desc":"查快递物流。配置快递接口后输入单号即可。","url":"express.json","size":913}]}
+{
+  "version": 2,
+  "updatedAt": "2026-12-19",
+  "base": "https://raw.githubusercontent.com/Morefux/xiaodou-pet/main/skills/",
+  "skills": [
+    {"id": "time", "name": "时间日期", "icon": "🕐", "version": "1.0", "desc": "问现在几点、今天几号、星期几。完全本地，不需要 API，也不需要联网。", "category": "实用", "url": "time.json", "size": 783},
+    {"id": "alarm", "name": "闹钟助手", "icon": "⏰", "version": "1.1", "desc": "一句话定闹钟，支持中文数字、上午/下午/晚上。定时前可先看当前时间。", "category": "实用", "url": "alarm.json", "size": 1046},
+    {"id": "timer", "name": "倒计时", "icon": "⏳", "version": "1.1", "desc": "一句话开始倒计时，支持分钟/秒钟/小时。", "category": "实用", "url": "timer.json", "size": 914},
+    {"id": "device", "name": "设备助手", "icon": "📱", "version": "1.0", "desc": "读电量、内存、存储、机型、网络、运营商、下次闹钟，可让 API 用人话总结。", "category": "实用", "url": "device.json", "size": 868},
+    {"id": "search", "name": "联网搜索", "icon": "🔍", "version": "1.0", "desc": "通用搜索：把关键词交给搜索接口拿回 N 条结果，再让 API 总结成一段中文回答。", "category": "内容", "url": "search.json", "size": 1197},
+    {"id": "movie", "name": "电影推荐", "icon": "🎬", "version": "1.0", "desc": "搜电影 / 看最近上映。先把关键词交给搜索接口拿回结果，再让 API 用一句话点评推荐。", "category": "内容", "url": "movie.json", "size": 1385},
+    {"id": "music", "name": "音乐推荐", "icon": "🎵", "version": "1.0", "desc": "搜歌 / 找歌单。可调搜索接口，拿回歌名歌手后交给 API 组织成推荐清单。", "category": "内容", "url": "music.json", "size": 1175},
+    {"id": "weather", "name": "天气", "icon": "🌤️", "version": "1.0", "desc": "查天气。可配置一个天气接口，拿回结果后由 API 用人话描述。", "category": "内容", "url": "weather.json", "size": 1010},
+    {"id": "express", "name": "查快递", "icon": "📦", "version": "1.0", "desc": "查快递物流。配置快递接口后输入单号即可。", "category": "实用", "url": "express.json", "size": 913}
+  ]
+}

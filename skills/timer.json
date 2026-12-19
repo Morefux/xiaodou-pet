@@ -1,0 +1,17 @@
+{
+  "id": "timer",
+  "name": "倒计时",
+  "icon": "⏳",
+  "version": "1.1",
+  "category": "实用",
+  "desc": "一句话开始倒计时，支持分钟/秒钟/小时。",
+  "author": "小豆",
+  "triggers": ["倒计时", "计时", "分钟后提醒我"],
+  "examples": ["倒计时5分钟", "10分钟后提醒我"],
+  "steps": [
+    {"name": "看时间", "action": "current_time", "desc": "记录开始时间"},
+    {"name": "开倒计时", "action": "clock", "arg": "auto", "desc": "按你说的时长开系统倒计时（本地执行）"},
+    {"name": "确认", "action": "ask", "desc": "API 用一句确认", "prompt": "用户说：{{input}}。系统执行结果：{{previous}}。请用一句中文告诉他倒计时已经开始。", "maxTokens": 50}
+  ],
+  "fallback": "倒计时开始啦"
+}

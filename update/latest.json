@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
+  "versionCode": 11,
+  "versionName": "2.9",
   "publishedAt": "2026-12-19",
   "minSdk": 24,
-  "notes": "· 新增静默拍照：说「拍照」或菜单点「📷 拍照」，不打开相机界面直接拍，存到相册 XiaodouPet 并冒泡「已拍照」\n· 新增截图：说「截屏」或菜单点「📸 截屏」，Android 11+ 静默截到相册 XiaodouPet，9/10 存系统 Screenshots\n· 前台服务补充 camera 类型，Android 7-9 增加存储权限（没给就存小豆专属目录）\n· 菜单「操作」组新增「📷 拍照」，截屏提示改成气泡显示保存位置",
-  "apkUrl": "https://aka.doubaocdn.com/s/WC7iWFOWYF",
+  "notes": "· 语音识别换成内置离线 STT（Vosk 中文小模型）：不再调用系统语音识别、不弹系统界面、不用联网，APK 内置模型，首次使用自动解压\n· 修复切换形象/改设置后桌宠不显示要重启、长按菜单「帮我点一下」跳回 App 提示找不到、气泡弹出后不自动消失\n· 新增「技能商店」：9 个可下载技能（时间、闹钟、倒计时、设备、搜索、电影、音乐、天气、快递），用完显示技能名/关键词/参考条数/怎么做的\n· 包体变大到约 62MB 是因为内置了中文离线语音模型（解压约 68MB）",
+  "apkUrl": "https://aka.doubaocdn.com/s/31xMspAbBw",
   "parts": []
 }

@@ -44,6 +44,7 @@
 | `open_url` | 打开网页（`arg` 是 url 模板） |
 | `nav` | 打开地图导航（`arg` 是地点，空则用关键词） |
 | `app_open` | 打开系统设置页（`arg` = wifi/bluetooth/location/...） |
+| `clock` | 本地设置系统闹钟 / 倒计时（`arg` 填 `auto` 时从你的话里自动解析时间，闹钟助手和倒计时技能用它） |
 
 ### 模板变量
 
