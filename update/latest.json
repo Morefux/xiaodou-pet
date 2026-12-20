@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "3.0",
-  "publishedAt": "2026-12-19",
+  "versionCode": 13,
+  "versionName": "3.1",
+  "publishedAt": "2026-12-20",
   "minSdk": 24,
-  "notes": "· 技能仓库改用国内镜像：自动依次尝试 gh-proxy.com → ghproxy.net → ghfast.top → ghproxy.cc → jsDelivr → gitmirror → GitHub 直连，刷新和下载都走通的节点；长按「刷新」可填自定义镜像\n· 修复点下载部分技能提示 HTTP 404：补齐了 7 个之前没传上 GitHub 的技能文件（时间、设备、搜索、电影、音乐、天气、快递）\n· 检查更新 / 更新内容同步也改走国内镜像，全失败才用本地日志\n· 新增「导入技能」：技能商店右上角点「导入」，支持选本地 .json 文件、粘贴 JSON 文本、填链接导入（GitHub 链接自动走镜像），导入后出现在「我的技能」并标记「本地导入」",
-  "apkUrl": "https://aka.doubaocdn.com/s/TqAaP9YNoi",
+  "notes": "· 全新形象系统：进入「选择角色」先点一下选中并立即生效（橙色选中框 + ✓ 角标），再点一次进入「角色设置」页\n· 角色设置页整页可滚动：最上面是当前角色形象大图（可左右滑动切换原版/Q版）\n· 胶囊式分子形象切换：浅色长胶囊轨道 + 深色小胶囊 + 实色选择框，切换时选中框滑过去、中间拉长连在一起再分开，像细胞分裂\n· 新增角色设定（人设）可编辑：小豆自创，其余 7 个参考网上 AI 拟人设定整理（DeepSeek 蓝色大鲸鱼、千问大小姐、Claude 圣女等），可保存、可恢复默认，AI 聊天按设定来演",
+  "apkUrl": "https://aka.doubaocdn.com/s/GmybUT7gEI",
   "parts": []
 }
