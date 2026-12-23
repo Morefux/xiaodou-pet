@@ -1,18 +1,1 @@
-{
-  "id": "movie",
-  "name": "电影推荐",
-  "icon": "🎬",
-  "version": "1.0",
-  "category": "内容",
-  "desc": "搜电影 / 看最近上映。先把关键词交给搜索接口拿回结果，再让 API 用一句话点评推荐。",
-  "author": "小豆",
-  "triggers": ["电影", "影片", "最近上映", "豆瓣电影", "推荐电影"],
-  "examples": ["推荐几部好看的电影", "最近有什么电影", "豆瓣高分电影"],
-  "search": {"base": "https://api.tianapi.com/films/index", "param": "key", "countParam": "num", "count": 5, "fields": "title,titleen,actors,types,area,runtime,language,summary", "maxChars": 900},
-  "steps": [
-    {"name": "抽关键词", "action": "current_time", "desc": "从话里抽出搜索关键词"},
-    {"name": "搜电影", "action": "search", "desc": "调用影讯接口，取前 5 条"},
-    {"name": "点评推荐", "action": "ask", "desc": "API 按结果写一段推荐", "prompt": "用户问：{{input}}。搜索关键词：{{query}}。接口返回了这些影片：\n{{data}}\n请用中文推荐 2-3 部，每部一句理由，最多 200 字。", "maxTokens": 320}
-  ],
-  "fallback": "电影推荐要先在技能里配置一个影讯 API Key；没配的话我先用本地话术"
-}
+{"id":"movie","name":"电影推荐","icon":"🎬","version":"1.2","category":"内容","desc":"搜电影或最近上映的片子，按查到的影片资料挑几部说说看点。","author":"小豆","triggers":["电影","影片","最近上映","豆瓣电影","推荐电影"],"examples":["推荐几部好看的电影","最近有什么电影","豆瓣高分电影"],"search":{"base":"https://api.tianapi.com/films/index","param":"key","countParam":"num","count":5,"fields":"title,titleen,actors,types,area,runtime,language,summary","maxChars":900},"steps":[{"name":"取片名或类型","action":"current_time","desc":"从话里找出想搜的片名或类型"},{"name":"搜电影","action":"search","desc":"查询影讯，取最相关的几条"},{"name":"点评推荐","action":"ask","desc":"点评推荐","prompt":"用户问：{{input}}\n搜索关键词：{{query}}\n查到的影片资料：\n{{data}}\n从这些结果里挑 2 到 3 部推荐，每部一句话说清看点或类型；资料里没有的不要编。控制在 180 字以内。","maxTokens":320}],"fallback":"没查到影片资料。在技能详情里配好影讯接口后再试试，或者换个片名。"}

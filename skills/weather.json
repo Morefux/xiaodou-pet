@@ -1,17 +1,1 @@
-{
-  "id": "weather",
-  "name": "天气",
-  "icon": "🌤️",
-  "version": "1.0",
-  "category": "内容",
-  "desc": "查天气。可配置一个天气接口，拿回结果后由 API 用人话描述。",
-  "author": "小豆",
-  "triggers": ["天气", "下雨", "气温", "多少度", "冷不冷"],
-  "examples": ["明天天气怎么样", "今天会不会下雨"],
-  "search": {"base": "", "param": "city", "countParam": "", "count": 1, "fields": "", "maxChars": 900},
-  "steps": [
-    {"name": "查天气", "action": "search", "desc": "调用天气接口（需自行配置 base）"},
-    {"name": "描述", "action": "ask", "desc": "API 用人话描述", "prompt": "用户问：{{input}}。地点关键词：{{query}}。接口返回：\n{{data}}\n请用一句中文告诉他天气如何、要不要带伞。", "maxTokens": 120}
-  ],
-  "fallback": "天气技能还没配置接口地址"
-}
+{"id":"weather","name":"天气","icon":"🌤️","version":"1.2","category":"内容","desc":"查本地或指定城市的实时天气、体感温度、最高最低温和下雨概率，没填 Key 也能用。","author":"小豆","triggers":["天气","下雨","气温","多少度","冷不冷"],"examples":["明天天气怎么样","今天会不会下雨"],"search":{"base":"","param":"city","countParam":"","count":1,"fields":"","maxChars":900},"steps":[{"name":"查天气","action":"search","desc":"读取天气数据（没填地址时用公开天气源）"},{"name":"把天气说清楚","action":"ask","desc":"把天气说清楚","prompt":"用户问：{{input}}\n查询地点：{{query}}\n天气数据：\n{{data}}\n用两三句家常话说清温度、体感、下不下雨，需要带伞或添衣就顺带一句；数据里没有的信息不要编。","maxTokens":120}],"fallback":"没查到天气，说个城市名我再试一次。"}

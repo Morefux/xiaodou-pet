@@ -1,17 +1,1 @@
-{
-  "id": "alarm",
-  "name": "闹钟助手",
-  "icon": "⏰",
-  "version": "1.1",
-  "category": "实用",
-  "desc": "一句话定闹钟，支持中文数字、上午/下午/晚上。定时前可先看当前时间。",
-  "author": "小豆",
-  "triggers": ["闹钟", "叫醒我", "叫我起床"],
-  "examples": ["定个明天早上7点的闹钟", "定个7点半的闹钟", "定个晚上九点的闹钟"],
-  "steps": [
-    {"name": "看时间", "action": "current_time", "desc": "先确认现在几点"},
-    {"name": "定闹钟", "action": "clock", "arg": "auto", "desc": "按你说的时间设置系统闹钟（本地执行）"},
-    {"name": "确认", "action": "ask", "desc": "API 用一句确认", "prompt": "用户说：{{input}}。系统执行结果：{{previous}}。当前时间：{{time}}。请用一句简短中文告诉他闹钟已定好。", "maxTokens": 60}
-  ],
-  "fallback": "闹钟定好啦，到点会叫你"
-}
+{"id":"alarm","name":"闹钟助手","icon":"⏰","version":"1.2","category":"实用","desc":"一句话定系统闹钟，听得懂中文数字和上午、下午、晚上。定之前会先核对当前时间。","author":"小豆","triggers":["闹钟","叫醒我","叫我起床"],"examples":["定个明天早上7点的闹钟","定个7点半的闹钟","定个晚上九点的闹钟"],"steps":[{"name":"看时间","action":"current_time","desc":"先确认现在几点"},{"name":"定闹钟","action":"clock","arg":"auto","desc":"按你说的时间设置系统闹钟"},{"name":"确认","action":"ask","desc":"确认","prompt":"用户刚才说：{{input}}\n系统执行结果：{{previous}}\n现在时间：{{time}}\n只用一句话告诉他闹钟定在了几点；没定成功就照实说原因。","maxTokens":60}],"fallback":"闹钟定好啦，到点会叫你"}

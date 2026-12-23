@@ -1,16 +1,1 @@
-{
-  "id": "device",
-  "name": "设备助手",
-  "icon": "📱",
-  "version": "1.0",
-  "category": "实用",
-  "desc": "读电量、内存、存储、机型、网络、运营商、下次闹钟，可让 API 用人话总结。",
-  "author": "小豆",
-  "triggers": ["电量", "内存", "存储", "机型", "设备信息", "运营商"],
-  "examples": ["看看我手机", "还剩多少内存", "电量怎么样"],
-  "steps": [
-    {"name": "读本机信息", "action": "device_info", "desc": "读取电量/内存/存储/网络/机型"},
-    {"name": "用人话说", "action": "ask", "desc": "API 用一句人话总结", "prompt": "用户问：{{input}}。本机信息：\n{{data}}\n请用一句简短中文回答他。", "maxTokens": 90}
-  ],
-  "fallback": "{{data}}"
-}
+{"id":"device","name":"设备助手","icon":"📱","version":"1.2","category":"实用","desc":"读手机电量、剩余内存、存储、网络、机型和下次闹钟，挑重点直接告诉你。","author":"小豆","triggers":["设备信息","手机配置","手机内存还剩多少"],"examples":["看看我手机","还剩多少内存","电量怎么样"],"steps":[{"name":"读本机信息","action":"device_info","desc":"读取电量、内存、存储、网络和机型"},{"name":"说重点","action":"ask","desc":"说重点","prompt":"用户问：{{input}}\n本机读到的信息：\n{{data}}\n挑用户关心的重点直接回答，两三句话说清，不用把所有参数念一遍。","maxTokens":90}],"fallback":"{{data}}"}
